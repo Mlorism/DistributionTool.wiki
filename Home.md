@@ -1,15 +1,17 @@
 Welcome to the DistributionTool wiki!
 
-Implemented (at least in some part):
+Implemented:
 * Login page.
 * Admin page.
 * ConfirmWindow.
 * PasswordWindow.
 
-To be implemented:
+Work in progress:
 * Products page.
+
+To be implemented:
 * Distribution page (including distribution methods).
 * Distribution summary.
 * Settings.
 
-05.04.2020
+12.06.2020
