@@ -8,9 +8,9 @@ Implemented:
 
 Work in progress:
 * Products page.
+* Distribution page (including distribution methods).
 
 To be implemented:
-* Distribution page (including distribution methods).
 * Distribution summary.
 * Settings.
 
