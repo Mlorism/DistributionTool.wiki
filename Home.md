@@ -14,4 +14,4 @@ To be implemented:
 * Distribution summary.
 * Settings.
 
-12.06.2020
+14.06.2020
