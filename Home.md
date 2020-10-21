@@ -5,15 +5,17 @@ Implemented:
 * Admin page.
 * ConfirmWindow.
 * PasswordWindow.
-* Database data created.
-
-Work in progress:
+* Database data.
 * Loading data from file to database.
 * Products page.
-* Distribution page (including distribution methods).
+* Distribution page (with one distribution method).
+
+Work in progress:
+* Distribution page (rest of distribution methods).
+* Distribution summary.
 
 To be implemented:
-* Distribution summary.
+
 * Settings.
 
-20.06.2020
+21.10.2020
