@@ -8,11 +8,12 @@ Implemented:
 * Database data.
 * Loading data from file to database.
 * Products page.
-* Distribution page (1/4 distribution methods).
+* Distribution page.
+* 1 distribution method.
 * Distribution summary.
 
 Work in progress:
-* Distribution page (3/4 distribution methods).
+* 3 distribution methods.
 
 To be implemented:
 
