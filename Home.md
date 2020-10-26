@@ -8,14 +8,14 @@ Implemented:
 * Database data.
 * Loading data from file to database.
 * Products page.
-* Distribution page (with one distribution method).
+* Distribution page (one distribution method).
+* Distribution summary.
 
 Work in progress:
 * Distribution page (rest of distribution methods).
-* Distribution summary.
 
 To be implemented:
 
 * Settings.
 
-21.10.2020
+26.10.2020
