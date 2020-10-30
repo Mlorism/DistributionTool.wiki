@@ -20,4 +20,4 @@ To be implemented:
 * Mass distribution based on current date.
 
 
-26.10.2020
+30.10.2020
