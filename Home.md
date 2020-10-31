@@ -9,15 +9,16 @@ Implemented:
 * Loading data from file to database.
 * Products page.
 * Distribution page.
-* 2 distribution method.
+* 3 distribution methods.
 * Distribution summary.
 * Settings.
 
 Work in progress:
-* 2 distribution methods.
+* 1 distribution method.
 
 To be implemented:
 * Mass distribution based on current date.
+* Tests & bug fixing.
 
 
-30.10.2020
+31.10.2020
