@@ -18,4 +18,7 @@ Implemented:
 Work in progress:
 * Tests & bug fixing.
 
+To do:
+* Description of the application (including the technologies used) on github.
+
 07.11.2020
