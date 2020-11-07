@@ -9,6 +9,7 @@ Implemented:
 * Loading data from file to database.
 * Products page.
 * Distribution page.
+* Sales trend curves and loading their data to database.
 * 4 distribution methods.
 * Distribution summary.
 * Settings.
