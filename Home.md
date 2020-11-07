@@ -12,13 +12,9 @@ Implemented:
 * 4 distribution methods.
 * Distribution summary.
 * Settings.
+* Mass distribution based on a date.
 
 Work in progress:
-* Current list bug fixing.
-
-To be implemented:
-* Mass distribution based on a date.
 * Tests & bug fixing.
 
-
-03.11.2020
+07.11.2020
